@@ -6092,35 +6092,5 @@ window.kxCrumble=()=>{
 })();
 </script>
 
-<!-- iOS Safari + Home Screen PWA: use one edge-to-edge fixed viewport rule.
-     Do not clamp the app to innerHeight/visualViewport.height: iOS can report
-     a shorter value than the standalone window and leave a blank strip. -->
-<style id="ck-ios-unified-viewport-fix">
-  html, body {
-    width: 100% !important;
-    height: 100% !important;
-    min-height: 100% !important;
-    max-height: none !important;
-    overflow: hidden !important;
-    overscroll-behavior: none !important;
-  }
-  .screen {
-    position: fixed !important;
-    inset: 0 !important;
-    width: 100% !important;
-    height: auto !important;
-    min-height: 0 !important;
-    max-height: none !important;
-    transform: none !important;
-    -webkit-transform: none !important;
-  }
-  .screen.active {
-    animation: ckScreenOpacityIn calc(0.85s * var(--anim-factor)) var(--ease-pro) forwards !important;
-  }
-  @keyframes ckScreenOpacityIn {
-    from { opacity: .78; }
-    to { opacity: 1; }
-  }
-</style>
 </body>
 </html>

@@ -721,11 +721,11 @@
   }
 
 
-  /* V2.4: stable iPhone viewport, tighter surfaces and calmer motion */
+  /* V2.4: use the full large viewport in standalone iPhone PWA */
   :root { --anim-factor: 1.28; }
   body.anim-speed-fast { --anim-factor: 0.88; }
-  html, body { height: 100%; min-height: 100%; max-height: none; }
-  .screen { top: 0; right: 0; bottom: 0; left: 0; height: auto; min-height: 0; max-height: none; }
+  html, body { height: 100lvh; min-height: 100lvh; max-height: none; }
+  .screen { top: 0; right: 0; bottom: auto; left: 0; height: 100lvh; min-height: 100lvh; max-height: none; }
   #aiScreen { padding-bottom: 0; }
   #aiScreen.kb-open .chat-input-area { padding-bottom: 8px; }
   #splashScreen { padding-bottom: max(env(safe-area-inset-bottom, 0px), 8px); }
